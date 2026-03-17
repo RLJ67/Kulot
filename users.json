@@ -1,0 +1,37 @@
+{
+    "users": [
+        {
+            "username": "Kulot",
+            "email": "llavorerandolfo6@gmail.com",
+            "password": "$2y$10$y47X0hwR\/Aw1sHi.Y.cJGeDboVJNwUDf3kGWqHD6NaUsMyDx8UvKO",
+            "otp": 700293,
+            "expires_at": 1773627251,
+            "otp_expiry": 1773627449
+        },
+        {
+            "username": "Sai",
+            "email": "llavorerandolfo6@gmail.com",
+            "password": "$2y$10$bbhAu6d3HcbVvV.ph3xE1u7Ga4pMZaPSD7NWZiLjzyiKZ4nPY1ISW",
+            "otp": 411344,
+            "expires_at": 1773627558
+        },
+        {
+            "username": "Basta",
+            "email": "llavorerandolfo6@gmail.com",
+            "password": "$2y$10$nEidxIaAMnYztKgQPVcY5.NsV.HX8RGEb9qnCoo4mTQctwcFULFR2",
+            "otp": 159056,
+            "expires_at": 1773628651,
+            "role": "Admin",
+            "otp_expiry": 1773628794
+        },
+        {
+            "username": "Kawhi",
+            "email": "llavorerandolfo6@gmail.com",
+            "password": "$2y$10$kHIab9YT1NMm.sibgnxLSed\/LDn3rbBMFPkIGq3BeBm0fSrmFvj6W",
+            "otp": 838756,
+            "expires_at": 1773753633,
+            "role": "Student",
+            "otp_expiry": 1773753697
+        }
+    ]
+}
